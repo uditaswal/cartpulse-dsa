@@ -37,4 +37,5 @@ python3 -m unittest discover -s day-01 -v
 | Day | Topic | Folder |
 | --- | --- | --- |
 | **Day 1** | Time & Space Complexity Beyond Textbook Big-O | [`day-01/`](day-01/) |
-| **Day 2** | Memory Hierarchy, CPU Caches & Why Big-O Lies *(coming next)* | — |
+| **Day 2** | Memory Hierarchy, CPU Caches & Why Big-O Lies in Practice | [`day-02/`](day-02/) |
+| **Day 3** | Bits, Numeric Representation & Quantization Foundations *(coming next)* | — |
