@@ -34,6 +34,11 @@ python3 -m unittest discover -s day-02 -v
 python3 day-03/bench.py
 python3 day-03/quiz.py
 python3 -m unittest discover -s day-03 -v
+
+# Day 4 — Static Arrays, Dynamic Arrays & Amortized Resizing
+python3 day-04/bench.py
+python3 day-04/quiz.py
+python3 -m unittest discover -s day-04 -v
 ```
 
 ## Course Progress
@@ -43,4 +48,5 @@ python3 -m unittest discover -s day-03 -v
 | **Day 1** | Time & Space Complexity Beyond Textbook Big-O | [`day-01/`](day-01/) |
 | **Day 2** | Memory Hierarchy, CPU Caches & Why Big-O Lies in Practice | [`day-02/`](day-02/) |
 | **Day 3** | Bits, Numeric Representation & Quantization Foundations | [`day-03/`](day-03/) |
-| **Day 4** | Static Arrays, Dynamic Arrays & Amortized Resizing *(coming next)* | — |
+| **Day 4** | Static Arrays, Dynamic Arrays & Amortized Resizing | [`day-04/`](day-04/) |
+| **Day 5** | Linked Lists & Pointer Costs *(coming next)* | — |
